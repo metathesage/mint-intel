@@ -1,0 +1,10 @@
+{
+  "name": "usdc",
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "rpc": "https://api.mainnet-beta.solana.com",
+  "capturedAt": "2026-11-30T22:11:45.592Z",
+  "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+  "lamports": 563551958138,
+  "dataLen": 82,
+  "dataBase64": "AQAAAJj+huiNm+Lqi8HMpIeLKYjCQPUrhCS/tA7Rot3LXhmbTzO1dcshHQAGAQEAAABicKqKWcWUBbRShshncubNEm6bil06OFNtN/e0FOi2Zw=="
+}

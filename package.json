@@ -1,0 +1,40 @@
+{
+  "name": "mint-intel",
+  "version": "0.1.0",
+  "description": "Decode SPL Token / Token-2022 mint authorities from raw account bytes into plain-language powers. Zero dependencies.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "private": false,
+  "exports": {
+    ".": "./src/powers.ts",
+    "./layout": "./src/mintLayout.ts",
+    "./extensions": "./src/extensions.ts",
+    "./base58": "./src/base58.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/solana-mint.test.ts tests/solana-corpus.test.ts",
+    "report": "node solana-report-fixtures.mjs",
+    "capture": "node solana-capture.mjs"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "files": [
+    "src",
+    "docs",
+    "fixtures",
+    "tests",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "solana",
+    "token-2022",
+    "spl-token",
+    "security",
+    "decoder",
+    "mint",
+    "permanent-delegate",
+    "transfer-hook"
+  ]
+}
