@@ -9,6 +9,22 @@ rename the asset — with the slot the account was read at.
 
 It does not ask a risk provider for an opinion, and it does not return a safety score.
 
+## Try it live
+
+**https://www.pnthr.xyz/solana** — a free Solana spotlight built on this decoder: live
+network stats, trending Solana tokens, Solana news, an account inspector, and Mint
+Intel. No login, no wallet, no API key for the person using it.
+
+Decode a mint yourself:
+
+```
+GET https://www.pnthr.xyz/api/solana/mint?mint=2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo
+```
+
+The response includes `powers`, `authorityRollup`, `coverage`, and the slot the account
+was read at. `RETAINED_POWERS` / `NO_RETAINED_POWERS` / `INCOMPLETE_READ`, never a
+safety rating.
+
 ## Why it exists
 
 Most token "risk" output is a third party's parse of the same account, rendered as
