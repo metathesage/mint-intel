@@ -1,7 +1,7 @@
 // Decode every captured fixture and print a compact report. Used to find where
 // the decoder is wrong or incomplete against real accounts.
 import { readFileSync, readdirSync } from "node:fs";
-import { buildMintIntel } from "../src/lib/solana/powers.ts";
+import { buildMintIntel } from "./src/powers.ts";
 
 for (const file of readdirSync("fixtures/solana").filter((f) => f.endsWith(".json")).sort()) {
   const raw = JSON.parse(readFileSync(`fixtures/solana/${file}`, "utf8"));

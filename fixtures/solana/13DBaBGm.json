@@ -1,11 +1,9 @@
 {
-  "name": "Lady with an Ermine",
-  "symbol": "ERMINE",
+  "name": "13DBaBGm",
   "mint": "13DBaBGmfTRdSgkgEW2ES8LN8oJ4NGHb6zc4sofdwJR",
   "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-  "slot": 477133177,
-  "parsedSlot": 477133179,
-  "capturedAt": "2026-12-03T22:08:50.228Z",
+  "slot": 478815012,
+  "capturedAt": "2026-12-08T01:59:33.000Z",
   "dataLen": 446,
   "dataBase64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQwAIACazeV9sr8gaw/DR08cvenNW65FxpF7Lit4BsXgut4KsBIAQACazeV9sr8gaw/DR08cvenNW65FxpF7Lit4BsXgut4KsAACf7fd/6J12RnKy2Xw9y8bNrvTL0ZXuA2nc3jrupNKEwCsAJrN5X2yvyBrD8NHTxy96c1brkXGkXsuK3gGxeC63gqwAAJ/t93/onXZGcrLZfD3Lxs2u9MvRle4DadzeOu6k0oTAAAATGFkeSB3aXRoIGFuIEVybWluZQYAAABFUk1JTkVDAAAAaHR0cHM6Ly9pcGZzLmlvL2lwZnMvUW1UNnVkV3ZvYm03blhOVUNKMVN1RkNXS3FhYmdBZzU3NlJMM1dtN25IUjlDWQAAAAA=",
   "parsedExtensions": [
@@ -13,8 +11,5 @@
     "metadataPointer",
     "tokenMetadata"
   ],
-  "mintAuthority": null,
-  "freezeAuthority": null,
-  "supply": "0",
-  "decimals": 6
+  "kind": "mainnet"
 }

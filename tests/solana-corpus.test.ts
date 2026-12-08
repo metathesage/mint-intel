@@ -13,7 +13,7 @@ function decodeFixture(file: string) {
 }
 
 test("every captured real account decodes completely with no unknown ids", () => {
-  const files = readdirSync("fixtures/solana").filter((f) => f.endsWith(".json"));
+  const files = readdirSync("fixtures/solana").filter((f) => f.endsWith(".json") && f !== "manifest.json");
   assert.ok(files.length >= 10, `expected a real corpus, found ${files.length} fixtures`);
   for (const file of files) {
     const { bytes, report } = decodeFixture(file);

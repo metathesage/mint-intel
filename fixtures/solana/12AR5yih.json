@@ -1,19 +1,14 @@
 {
   "name": "12AR5yih",
-  "symbol": null,
   "mint": "12AR5yihid9wxUHDf5xKqLpPkRX4nyaSKiAD7LXmLBu",
   "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
-  "slot": 477133175,
-  "parsedSlot": 477133175,
-  "capturedAt": "2026-12-03T22:08:49.555Z",
+  "slot": 478815012,
+  "capturedAt": "2026-12-08T01:59:33.001Z",
   "dataLen": 270,
   "dataBase64": "AQAAAFLpFgvpQHz+kzg+myTBZI3nK/3TQNOaM2fJn1yzl8+jAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQ4AQABS6RYL6UB8/pM4PpskwWSN5yv900DTmjNnyZ9cs5fPow0joAAIwqW6Pkhg/6P6NUS888aP99ZzSeCQjfDUW/KVAwAgAFLpFgvpQHz+kzg+myTBZI3nK/3TQNOaM2fJn1yzl8+j",
   "parsedExtensions": [
     "transferHook",
     "mintCloseAuthority"
   ],
-  "mintAuthority": "6aeaH8q7unhosrg3rn3eqi3pUz1DxDyU2aQvGPF2s6dg",
-  "freezeAuthority": null,
-  "supply": "0",
-  "decimals": 0
+  "kind": "mainnet"
 }

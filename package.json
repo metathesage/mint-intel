@@ -12,7 +12,8 @@
     "./base58": "./src/base58.ts"
   },
   "scripts": {
-    "test": "node --test tests/solana-mint.test.ts tests/solana-corpus.test.ts",
+    "test": "node --test tests/solana-mint.test.ts tests/solana-corpus.test.ts tests/manifest.test.ts",
+    "corpus": "node build-corpus.mjs",
     "report": "node solana-report-fixtures.mjs",
     "capture": "node solana-capture.mjs"
   },

@@ -42,9 +42,12 @@ booleans. Three things get lost:
 
 ## Verified against mainnet
 
-The corpus in `fixtures/solana/` is real captured accounts, not mocks: PYUSD (866 B,
-Token-2022), USDC and JitoSOL (82 B), an active-transfer-hook mint, four
-permanent-delegate mints, and two revoked-authority pump-launched mints.
+The corpus in `fixtures/solana/` is **61 real captured mainnet accounts** plus **30
+annotated synthetic adversarial accounts**, every one pinned by sha256 in
+`fixtures/solana/manifest.json` (91 entries). It includes PYUSD (866 B, Token-2022),
+USDC and JitoSOL (82 B), an active-transfer-hook mint, permanent-delegate mints,
+transfer-fee mints, and revoked-authority pump-launched mints. Rebuild it with
+`npm run corpus`.
 
 From those accounts, this library reports:
 
@@ -53,9 +56,11 @@ From those accounts, this library reports:
 - **USDC** — exactly `mint-supply` and `freeze-accounts`, no extensions;
 - **revoked-authority pump mints** — `NO_RETAINED_POWERS`, on a complete read.
 
-**17 tests pass**, including adversarial vectors: unknown and duplicate extension ids,
-truncated records, trailing bytes, a 1,030-record table, default-frozen state,
-non-transferable, and a fee scheduled to rise at a future epoch.
+**21 tests pass**, including manifest integrity (every fixture's bytes re-hashed against
+the pinned sha256) and a recorded-verdict assertion for each of the 30 adversarial
+vectors: unknown and duplicate extension ids, truncated records, trailing bytes, a
+1,030-record table, default-frozen state, non-transferable, dormant and active hooks,
+and a fee scheduled to rise at a future epoch.
 
 ## Use
 

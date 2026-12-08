@@ -1,0 +1,9 @@
+{
+  "name": "plain-spl-short",
+  "kind": "synthetic",
+  "defect": "buffer shorter than the 82-byte base layout",
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "dataLen": 40,
+  "dataBase64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+  "expectedVerdict": "DECODE_ERROR"
+}

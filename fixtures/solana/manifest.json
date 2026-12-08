@@ -1,0 +1,676 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-08T01:59:33.118Z",
+  "mainnet": 61,
+  "synthetic": 30,
+  "total": 91,
+  "fixtures": [
+    {
+      "file": "fixtures/solana/2b1kV6Dk.json",
+      "kind": "mainnet",
+      "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "sha256": "1efb22899533b4e4cafff0734a0198bac297e532b0d4f9487d8c49a77e54bfff",
+      "bytes": 866
+    },
+    {
+      "file": "fixtures/solana/EPjFWdd5.json",
+      "kind": "mainnet",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "sha256": "25c8601ea80f9ac81ee0f4e6cc495718eca676effade5f0d945ec99238f874b5",
+      "bytes": 82
+    },
+    {
+      "file": "fixtures/solana/Es9vMFrz.json",
+      "kind": "mainnet",
+      "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "sha256": "9e2beaa07a7180011b5ee0eb8ebc0c277f11d208dcbffe8d0ba9586c50c2093d",
+      "bytes": 82
+    },
+    {
+      "file": "fixtures/solana/So111111.json",
+      "kind": "mainnet",
+      "mint": "So11111111111111111111111111111111111111112",
+      "sha256": "b0f919425a529f4971ef8dabd535aec34947d5c8c4885df80dae91635b98c5f3",
+      "bytes": 82
+    },
+    {
+      "file": "fixtures/solana/J1toso1u.json",
+      "kind": "mainnet",
+      "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+      "sha256": "673dd70bee4ef26ae049507fd460e1dd2af788627c9094a10384325f3d24edca",
+      "bytes": 82
+    },
+    {
+      "file": "fixtures/solana/DezXAZ8z.json",
+      "kind": "mainnet",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "sha256": "20c483b1345bf16690830db055e759828c0cd63c866dad9a64459be543c29c2f",
+      "bytes": 82
+    },
+    {
+      "file": "fixtures/solana/JUPyiwrY.json",
+      "kind": "mainnet",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "sha256": "da37810ecd5a48399728feca2c11aef3e9d50f1a0ef03097d1b1aae5cff07be8",
+      "bytes": 82
+    },
+    {
+      "file": "fixtures/solana/GG8iVd4B.json",
+      "kind": "mainnet",
+      "mint": "GG8iVd4BWvv9B4TVEaAqpiqVehVyzox7Mi7bG8aKpump",
+      "sha256": "120c8781021bd0ae83c74c1375c82633b116c5094c983e456309de4f93e3a269",
+      "bytes": 397
+    },
+    {
+      "file": "fixtures/solana/3fWp9A3Q.json",
+      "kind": "mainnet",
+      "mint": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
+      "sha256": "6e73e69e60bc219b835c3ca490ac85efdc79dcc28510c54c9d327f793a218c66",
+      "bytes": 412
+    },
+    {
+      "file": "fixtures/solana/HESVDeyg.json",
+      "kind": "mainnet",
+      "mint": "HESVDeyg1ef6Ne4nNMHG16yrTtLcQzwU9gxackfopump",
+      "sha256": "8ce184d2d5e74d91d7a42f47b6fc6c86d1d70f056e4311dc28e4cdb33b9fb725",
+      "bytes": 375
+    },
+    {
+      "file": "fixtures/solana/EZZFt2qs.json",
+      "kind": "mainnet",
+      "mint": "EZZFt2qsk4UrDpgXyG7JvhcyYx7iQqd9eca7n2Nipump",
+      "sha256": "05fcc9d65c059b94e3214a18d011dc88cd5d0dab086e2d5a6c9a12f4ba73c89d",
+      "bytes": 410
+    },
+    {
+      "file": "fixtures/solana/8ZFUTTUD.json",
+      "kind": "mainnet",
+      "mint": "8ZFUTTUDL5dKUH3SuBsirtitQjagyy92zTX8Qw2vpump",
+      "sha256": "818be297f8a3aa52193db580424219bdfb2f327773c3aad8fd0342dedffe2fec",
+      "bytes": 381
+    },
+    {
+      "file": "fixtures/solana/rmecnB3t.json",
+      "kind": "mainnet",
+      "mint": "rmecnB3tVYMFMJk3SxieZhPa1XyzLeP5VyRTwDkETCH",
+      "sha256": "62151b06ad5b75c0663704213716933f69e636e343f09cfdea95118bd9db5ce5",
+      "bytes": 82
+    },
+    {
+      "file": "fixtures/solana/2AMMu9YZ.json",
+      "kind": "mainnet",
+      "mint": "2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK",
+      "sha256": "92c0c05a843dfc0f71ea5ac208bedecfc68b31f775a29d1ad647f30d14a94c13",
+      "bytes": 400
+    },
+    {
+      "file": "fixtures/solana/AuSfR3Ao.json",
+      "kind": "mainnet",
+      "mint": "AuSfR3AoMAP8u1aShfA6zALuSTfMEdjDwKEgtCRuHWVT",
+      "sha256": "72ef7c43253ca1091f7870420f290a0580a26b6325eb1bc96d94fc3496ea8c80",
+      "bytes": 391
+    },
+    {
+      "file": "fixtures/solana/CcGypbPx.json",
+      "kind": "mainnet",
+      "mint": "CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump",
+      "sha256": "b11125f21b07fce0e774f94ca3d71e7320b6c8dfac97b84bb55ae0ed0a961757",
+      "bytes": 414
+    },
+    {
+      "file": "fixtures/solana/HCnXrw1x.json",
+      "kind": "mainnet",
+      "mint": "HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump",
+      "sha256": "cd2ba888a69ab0fd5357c396d26fbb800afe940b103a5001fe805ae357b9ad6d",
+      "bytes": 418
+    },
+    {
+      "file": "fixtures/solana/2r2HxNgK.json",
+      "kind": "mainnet",
+      "mint": "2r2HxNgKguYZoqnqoGRCpNEpxxG4bHoZMM8q3V3kpump",
+      "sha256": "ac15a931d28f0b30f65bb72488d4909623f187b0dfab098f7a99534c65392929",
+      "bytes": 404
+    },
+    {
+      "file": "fixtures/solana/3322E4Gs.json",
+      "kind": "mainnet",
+      "mint": "3322E4GsLsSy4QwY4ZRE6pZcT7vCcR4BSm4kunympump",
+      "sha256": "f46cca790e118f9916b17332f10062e2628bc13be5523ca634e8a99849e42ad1",
+      "bytes": 417
+    },
+    {
+      "file": "fixtures/solana/5LAYPNum.json",
+      "kind": "mainnet",
+      "mint": "5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump",
+      "sha256": "19ad5aaf99cbd1819a38e76e93f2e881bf8bc6c84feef2603102c23c870ddf91",
+      "bytes": 421
+    },
+    {
+      "file": "fixtures/solana/3koHoSDP.json",
+      "kind": "mainnet",
+      "mint": "3koHoSDPPMMVZDgsCBqUQsn28yfQbLjdBHLxFZ83pump",
+      "sha256": "7aacba86ce393e01f86a5c9ca4fd86820a1886a4e27784d2a31c0f930aea9283",
+      "bytes": 376
+    },
+    {
+      "file": "fixtures/solana/BBAbNU8T.json",
+      "kind": "mainnet",
+      "mint": "BBAbNU8TLLTAmgz6RSJ51Zag74VN5mjCEo1BYtNZpump",
+      "sha256": "6a666c0a17573dd068875f28e8552cbac124d7740924d53669c484a150ddf29a",
+      "bytes": 415
+    },
+    {
+      "file": "fixtures/solana/3msU6EAD.json",
+      "kind": "mainnet",
+      "mint": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
+      "sha256": "b1fa5bb66d6b8f621f7e6049f1b1c22fb6bb75dabc358b8b41b4d2f147dbad80",
+      "bytes": 410
+    },
+    {
+      "file": "fixtures/solana/m8CsBfoH.json",
+      "kind": "mainnet",
+      "mint": "m8CsBfoHgei9aVovLMtLnmxBuNHWvN5QHgQkpEYpump",
+      "sha256": "1977550a56b0fb2e1f529e3fddb3de251f68b168900bd40a5c1027f08729d080",
+      "bytes": 404
+    },
+    {
+      "file": "fixtures/solana/HDY4Ax49.json",
+      "kind": "mainnet",
+      "mint": "HDY4Ax49Qy6efNP6katdhVhMN3o578RGP72ju5bCpump",
+      "sha256": "45b5fbb6e8ce3023c1575ad4bc9e8f023d47d5b76f81e6a510457e101a9663b4",
+      "bytes": 373
+    },
+    {
+      "file": "fixtures/solana/wTeCdUjt.json",
+      "kind": "mainnet",
+      "mint": "wTeCdUjtqmfDPe1pFaqhmbWhGhKVKnhPPLbaAvjXbit",
+      "sha256": "f6a608051a49f7ada9b026cd57fba5690f4a5562556dbaaec60d9c0aebfe7e1d",
+      "bytes": 427
+    },
+    {
+      "file": "fixtures/solana/GfJvYA6j.json",
+      "kind": "mainnet",
+      "mint": "GfJvYA6jDqSY4KcEYSxrfme4FmzhjcM2RzxhKyDjpump",
+      "sha256": "426dc487a5288b4c81e1f0cebaf3f27ce6207e823b36b0a99fb693a6552a1367",
+      "bytes": 398
+    },
+    {
+      "file": "fixtures/solana/FptoJXuz.json",
+      "kind": "mainnet",
+      "mint": "FptoJXuz6whZMpWe88sjeYDHvQDVeZVe9WPbyGo2pump",
+      "sha256": "694eae4483c28bbc234c0137821c51fdff12f951c39448b98dd85364e5984bec",
+      "bytes": 417
+    },
+    {
+      "file": "fixtures/solana/ES6yxEFn.json",
+      "kind": "mainnet",
+      "mint": "ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump",
+      "sha256": "57ae383747909489a69455e8948edf4cb2947ebf354ea020fe88190a3842465d",
+      "bytes": 417
+    },
+    {
+      "file": "fixtures/solana/8CUD925K.json",
+      "kind": "mainnet",
+      "mint": "8CUD925Kw2tVM2GFffKqPkdxnWgfjBPo1mxwN8hLward",
+      "sha256": "6d74206c85ee246d499e2964ebb127f6752f95b6b7b8f404a4a54bdd03a3dc51",
+      "bytes": 406
+    },
+    {
+      "file": "fixtures/solana/47dQ6JgM.json",
+      "kind": "mainnet",
+      "mint": "47dQ6JgMYjmNzR9YL6v8jsh2FJvcca53k5mTGUEppump",
+      "sha256": "858495274b8736eca736714b410d55e430d6080ef5790d3faac52fa5125a368d",
+      "bytes": 418
+    },
+    {
+      "file": "fixtures/solana/6KDh3wLS.json",
+      "kind": "mainnet",
+      "mint": "6KDh3wLSZMg37nnU7prtKZr7Rut7WQGSf33Vp1G7pump",
+      "sha256": "316f9a621071ca4530dfdb2e2bd203f62fff31c4c5ba5c0807600d06d76b236c",
+      "bytes": 417
+    },
+    {
+      "file": "fixtures/solana/H6KCCXny.json",
+      "kind": "mainnet",
+      "mint": "H6KCCXnyAS4yHfwmF2trkHb68BsY2zvwZcaEApbgpump",
+      "sha256": "7751b93680885aa8c1172b3b3449dce77ee237f7346dacf1c92232e50c6e4ab3",
+      "bytes": 415
+    },
+    {
+      "file": "fixtures/solana/4kHkXBo2.json",
+      "kind": "mainnet",
+      "mint": "4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump",
+      "sha256": "523ff4516ab428498f972a82403a4e8aabeb6857ca48c354d0092887d06a94b4",
+      "bytes": 428
+    },
+    {
+      "file": "fixtures/solana/CR7qZaHh.json",
+      "kind": "mainnet",
+      "mint": "CR7qZaHhkUgNF5hi6is2mbNFRg5AiunGeF4NVcxdpump",
+      "sha256": "95f5d2df208df088a826f3f90dfcf18589278f3df5638f316f78e54a5bc7b12b",
+      "bytes": 402
+    },
+    {
+      "file": "fixtures/solana/AsSWrJhr.json",
+      "kind": "mainnet",
+      "mint": "AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump",
+      "sha256": "c7604127ecccfe22e5d6c3726059b33b82dcec2499ee09fa1ece3fc685975aa7",
+      "bytes": 413
+    },
+    {
+      "file": "fixtures/solana/EwUVBpdM.json",
+      "kind": "mainnet",
+      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+      "sha256": "6a7ffe68943df632b450616f702f05128304e707c41b82c34a1124da9f3a1f5b",
+      "bytes": 412
+    },
+    {
+      "file": "fixtures/solana/YbUfKwCg.json",
+      "kind": "mainnet",
+      "mint": "YbUfKwCgtrMnUSNA1B4opLo85E4xAwWzzMZLhLHpump",
+      "sha256": "fe56e362f0ba7eeb9bda5560eb087cfbdb83672facb6055f7ae98ff30f51322f",
+      "bytes": 413
+    },
+    {
+      "file": "fixtures/solana/C5wGDyBF.json",
+      "kind": "mainnet",
+      "mint": "C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump",
+      "sha256": "3c714388867acc2314af2ec486a9b5ee563109c78ebd238022e3d3dbc4a5d70c",
+      "bytes": 405
+    },
+    {
+      "file": "fixtures/solana/J3YGucjN.json",
+      "kind": "mainnet",
+      "mint": "J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump",
+      "sha256": "536b8922e452bc4ad3ac01e83e552500909d75ad6548bcd2e4ca339e0101a70e",
+      "bytes": 406
+    },
+    {
+      "file": "fixtures/solana/Dx45QV8N.json",
+      "kind": "mainnet",
+      "mint": "Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump",
+      "sha256": "22f038e82153a6c300831cb5933b3d35b8b6de662189b4cc576386ac319ee28d",
+      "bytes": 410
+    },
+    {
+      "file": "fixtures/solana/B34nXKzC.json",
+      "kind": "mainnet",
+      "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+      "sha256": "9ec0b5b13a1494e0bab31f9b40673fe2df28aaf411416dd02ec45487015355ea",
+      "bytes": 383
+    },
+    {
+      "file": "fixtures/solana/FL5YCLMo.json",
+      "kind": "mainnet",
+      "mint": "FL5YCLMoDVeA92FdanbvJRUJNzU9n7qVEezbngWDpump",
+      "sha256": "ca32da479d5c05d7f460b3de6038eaf07b3c772d0e91cedd57a307a71cb5e982",
+      "bytes": 414
+    },
+    {
+      "file": "fixtures/solana/GfCYBjm5.json",
+      "kind": "mainnet",
+      "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
+      "sha256": "1b375eceebd1e431f4ef5ce9decbad61dcc435fe89a46aaebcbb8a4b4097e1d8",
+      "bytes": 412
+    },
+    {
+      "file": "fixtures/solana/E34jN7HC.json",
+      "kind": "mainnet",
+      "mint": "E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1",
+      "sha256": "ad5a808bf83915c531c47a611fc0915c9c782ef0e92d7ce958b709bce2a651c6",
+      "bytes": 362
+    },
+    {
+      "file": "fixtures/solana/BCWdF42f.json",
+      "kind": "mainnet",
+      "mint": "BCWdF42fE7f5vTEuTBgtVJMv3u49FEs9UQJjEUqRpump",
+      "sha256": "fbe4e39d173b7305410751cb6e5b7d16faf387d615095373325497e3ca8f8902",
+      "bytes": 419
+    },
+    {
+      "file": "fixtures/solana/ACb7gZZv.json",
+      "kind": "mainnet",
+      "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
+      "sha256": "98bc1337467abf5104493dffa6d30b841f17e562b812dd0cf4fcc2c4945e8fd2",
+      "bytes": 412
+    },
+    {
+      "file": "fixtures/solana/3VkxfUKb.json",
+      "kind": "mainnet",
+      "mint": "3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump",
+      "sha256": "43c42c1904971b4da4772125b482869d57ccc6d083295f41e21e131306e6f6ba",
+      "bytes": 399
+    },
+    {
+      "file": "fixtures/solana/111Aj7p1.json",
+      "kind": "mainnet",
+      "mint": "111Aj7p1gK1gDr8sqZ6d2AtUSgwhGkqBKjrZmCE3SLV",
+      "sha256": "ea4d66bdea966a9d02266c41134f2fff359e7fa74786a44761fc139d7338090e",
+      "bytes": 507
+    },
+    {
+      "file": "fixtures/solana/115CVxqW.json",
+      "kind": "mainnet",
+      "mint": "115CVxqWd2877E5jebjZGdBaHKaM8oLu2BNU3PuhSdR",
+      "sha256": "c550e152df7cafbfe43fca782e7b32a3cb7058c180b2f2a574a7b3a25625a9cd",
+      "bytes": 527
+    },
+    {
+      "file": "fixtures/solana/11MvMa1N.json",
+      "kind": "mainnet",
+      "mint": "11MvMa1NuCUoNrxDb9bSRiQFsX2efaM1b2u2GgR5viQ",
+      "sha256": "51d3f36a2df6e8931f2ff364bb2f95255f66cc8fa3d1e94e90ef34301c463e08",
+      "bytes": 496
+    },
+    {
+      "file": "fixtures/solana/11hdr4sv.json",
+      "kind": "mainnet",
+      "mint": "11hdr4svG5o2Ko6vKhRm1CpYmSHLkTJxnTX5LZ9aTw",
+      "sha256": "58a5060a71d19f589d21717fa95a2d7604197b28d87b3bb1cf58bd597f38b3e1",
+      "bytes": 480
+    },
+    {
+      "file": "fixtures/solana/114GHmiT.json",
+      "kind": "mainnet",
+      "mint": "114GHmiTneaUpCDspmixHWPLgzyis4K8tqusdQvLgLm",
+      "sha256": "a1460c17065021e53c844736d0c01597b20ccf8e9e2667bac1a81f6e7cbbfad2",
+      "bytes": 495
+    },
+    {
+      "file": "fixtures/solana/11Fc1dzT.json",
+      "kind": "mainnet",
+      "mint": "11Fc1dzTmYJvRTuxMvCq81RX9AvKYF7k1strBFWzhuN",
+      "sha256": "5158a3c4ba3647d8d18fef8bbd4acef230c333b0ad8b21dda0ec57a3dfaa28a7",
+      "bytes": 451
+    },
+    {
+      "file": "fixtures/solana/12J6fSpv.json",
+      "kind": "mainnet",
+      "mint": "12J6fSpv4j7Xtzjh8BharHY9aSJCBsMgycJsDTdCjHJ",
+      "sha256": "7edfd4f183e7fb1223f7c13e122cdbb83aa52a3d06f8326df36bae3a4a21b93e",
+      "bytes": 409
+    },
+    {
+      "file": "fixtures/solana/12Sdtqt8.json",
+      "kind": "mainnet",
+      "mint": "12Sdtqt8NVYFPJEWfZw3rUG9jrBAUWCs6ayE1CVZhnn",
+      "sha256": "f790f3eae04d91073a5b899b8aa1f8d09023e17f112d4150959cfd9bb991419d",
+      "bytes": 442
+    },
+    {
+      "file": "fixtures/solana/13DBaBGm.json",
+      "kind": "mainnet",
+      "mint": "13DBaBGmfTRdSgkgEW2ES8LN8oJ4NGHb6zc4sofdwJR",
+      "sha256": "a2a8aae00aaa87a104f8488bfad0d262b78bae9c703c71dbd0d6ee7f10d03b99",
+      "bytes": 446
+    },
+    {
+      "file": "fixtures/solana/12AR5yih.json",
+      "kind": "mainnet",
+      "mint": "12AR5yihid9wxUHDf5xKqLpPkRX4nyaSKiAD7LXmLBu",
+      "sha256": "2bba3f351e17435f148cd10f36f9d2864c797b6d5c45410ce90f6174e548e299",
+      "bytes": 270
+    },
+    {
+      "file": "fixtures/solana/111126JE.json",
+      "kind": "mainnet",
+      "mint": "111126JExxuowNpaomcmkD4EAWwUcACxzEkZwBNj1NX",
+      "sha256": "ed7a3453baa270b55926de2ea9dc4a2c3c213ff09351a8462134a4ed3d8bdf25",
+      "bytes": 397
+    },
+    {
+      "file": "fixtures/solana/11132Bsp.json",
+      "kind": "mainnet",
+      "mint": "11132BspNfEkYU7TZRw8T6kR7Kn48NZi4d1EBsEnEfb",
+      "sha256": "752df55b2865389467dfa67c31438df04a7d3675e0c987ac5e044431c0b10193",
+      "bytes": 517
+    },
+    {
+      "file": "fixtures/solana/1114BKJZ.json",
+      "kind": "mainnet",
+      "mint": "1114BKJZnogdEUNeXqkb72RrqrkWyhrHusN2ZkwmNaY",
+      "sha256": "1f35227bf49cb6f694de4e3a1c40162c5d5240e7a264c4a6db63897bf382da8a",
+      "bytes": 408
+    },
+    {
+      "file": "fixtures/solana/adversarial/unknown-extension-id.json",
+      "kind": "synthetic",
+      "defect": "unrecognized extension id 250 must fail closed",
+      "expectedVerdict": "INCOMPLETE_READ",
+      "sha256": "71d33eafcf28e3092581ed1a6d17c44f17b8ca33038d53b74fad2b54038af831",
+      "bytes": 202
+    },
+    {
+      "file": "fixtures/solana/adversarial/unknown-extension-id-high.json",
+      "kind": "synthetic",
+      "defect": "unrecognized extension id 999 must fail closed",
+      "expectedVerdict": "INCOMPLETE_READ",
+      "sha256": "03a5f9da392c19302365b2899e72cbe3f6300e97ecbacc869d4c977b326fe38a",
+      "bytes": 202
+    },
+    {
+      "file": "fixtures/solana/adversarial/duplicate-extension.json",
+      "kind": "synthetic",
+      "defect": "same extension id twice is a malformed mint",
+      "expectedVerdict": "INCOMPLETE_READ",
+      "sha256": "956e9c7a6c70b3d3f008fe296568b2a55ad432982866e26d4289f9f83db7c4dc",
+      "bytes": 238
+    },
+    {
+      "file": "fixtures/solana/adversarial/duplicate-metadata.json",
+      "kind": "synthetic",
+      "defect": "duplicate tokenMetadata is malformed",
+      "expectedVerdict": "INCOMPLETE_READ",
+      "sha256": "0567b5782b92e86c594a461c1232cf51750237fda38fd9157ba0bbb7f960c514",
+      "bytes": 238
+    },
+    {
+      "file": "fixtures/solana/adversarial/truncated-record.json",
+      "kind": "synthetic",
+      "defect": "record length exceeds remaining bytes",
+      "expectedVerdict": "INCOMPLETE_READ",
+      "sha256": "7568366528c7d6b14bcfcc02d6ce973a5225dc90dcd572434e2a7acf6fc9e66c",
+      "bytes": 190
+    },
+    {
+      "file": "fixtures/solana/adversarial/trailing-bytes.json",
+      "kind": "synthetic",
+      "defect": "three unread bytes after the last record",
+      "expectedVerdict": "INCOMPLETE_READ",
+      "sha256": "d48ec12f25ce993af742537ae2135de5bf5644f332cd73d9cfa4e6a3576f63b5",
+      "bytes": 205
+    },
+    {
+      "file": "fixtures/solana/adversarial/record-count-cap.json",
+      "kind": "synthetic",
+      "defect": "1030 records must be refused rather than walked forever",
+      "expectedVerdict": "INCOMPLETE_READ",
+      "sha256": "a8c6fa3412da66d8f1c02909609c30cb2ec463211e110176024450d5ba95df68",
+      "bytes": 4286
+    },
+    {
+      "file": "fixtures/solana/adversarial/permanent-delegate.json",
+      "kind": "synthetic",
+      "defect": "delegate can move or burn any holder's balance",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "999b5ed8f22fdfb1c595815d4d0ce06de6962a75e58045f8c65c3fde30365335",
+      "bytes": 202
+    },
+    {
+      "file": "fixtures/solana/adversarial/non-transferable.json",
+      "kind": "synthetic",
+      "defect": "non-transferable mint cannot be sold by construction",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "6e8b0b38f260009825af32facf3b82cdc9f033c1102ec0fcd08e970ef1eeb558",
+      "bytes": 170
+    },
+    {
+      "file": "fixtures/solana/adversarial/default-frozen.json",
+      "kind": "synthetic",
+      "defect": "new token accounts start frozen",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "3655e44ca4325ee7899b3cdb1b4f7fe1a65eec0364c80703603fd0ee7f2564d8",
+      "bytes": 171
+    },
+    {
+      "file": "fixtures/solana/adversarial/default-initialized.json",
+      "kind": "synthetic",
+      "defect": "default initialized state is not a freeze power",
+      "expectedVerdict": "NO_RETAINED_POWERS",
+      "sha256": "637087496e87dea987219de5ce800475f3644d8773f1c8b9c252cd6dd87bee79",
+      "bytes": 171
+    },
+    {
+      "file": "fixtures/solana/adversarial/fee-step-up.json",
+      "kind": "synthetic",
+      "defect": "fee authority with a scheduled 500 bps rise at epoch 999",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "27457cb92d34bae8976c68a672965cbe9e104c3121ca2fb1a9291cc4a468e82f",
+      "bytes": 278
+    },
+    {
+      "file": "fixtures/solana/adversarial/dormant-transfer-hook.json",
+      "kind": "synthetic",
+      "defect": "authority set, programId zero: dormant, not absent",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "052e974404d1bba8bb514bc8c80623c858ea3984076fdca3dfce20fd2d62b251",
+      "bytes": 202
+    },
+    {
+      "file": "fixtures/solana/adversarial/active-transfer-hook.json",
+      "kind": "synthetic",
+      "defect": "live hook program with an authority that can replace it",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "c4d6e29bf70f3e4e4bd8b6c60c450d766fd979ab15715285ba7a193f256eef04",
+      "bytes": 234
+    },
+    {
+      "file": "fixtures/solana/adversarial/mint-close-authority.json",
+      "kind": "synthetic",
+      "defect": "mint can be closed by its close authority",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "ddcb395a5822ed1bb6aad9815df8889df33a7b1d840a6ec58a91aaf42f654d22",
+      "bytes": 202
+    },
+    {
+      "file": "fixtures/solana/adversarial/confidential-mint.json",
+      "kind": "synthetic",
+      "defect": "confidential transfer mint with auto-approve enabled",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "06fd8e3bb6654924ed1641c9d4bd124c6ae74f57b61aeabdac8cb72b1c9fecd5",
+      "bytes": 235
+    },
+    {
+      "file": "fixtures/solana/adversarial/confidential-fee-config.json",
+      "kind": "synthetic",
+      "defect": "confidential transfer fee config with harvest enabled",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "b41728bd80fd640a28a96ff5851d3f23759caf128511f7bebc970d7882c80f67",
+      "bytes": 299
+    },
+    {
+      "file": "fixtures/solana/adversarial/metadata-pointer.json",
+      "kind": "synthetic",
+      "defect": "metadata pointer authority can repoint metadata",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "085e8f8c9f8d41333532ad7f3b5345e640bd05679cbe7abb7125c398ea8999cd",
+      "bytes": 234
+    },
+    {
+      "file": "fixtures/solana/adversarial/plain-spl-no-authorities.json",
+      "kind": "synthetic",
+      "defect": "82-byte mint with every authority revoked",
+      "expectedVerdict": "NO_RETAINED_POWERS",
+      "sha256": "5e140ee818860fbec927832d59aabd7d477d1831e985f4ee1a8d083a81afe685",
+      "bytes": 82
+    },
+    {
+      "file": "fixtures/solana/adversarial/plain-spl-short.json",
+      "kind": "synthetic",
+      "defect": "buffer shorter than the 82-byte base layout",
+      "expectedVerdict": "DECODE_ERROR",
+      "sha256": "2c34ce1df23b838c5abf2a7f6437cca3d3067ed509ff25f11df6b11b582b51eb",
+      "bytes": 40
+    },
+    {
+      "file": "fixtures/solana/adversarial/extended-too-short.json",
+      "kind": "synthetic",
+      "defect": "extended account too short to hold a discriminator",
+      "expectedVerdict": "INCOMPLETE_READ",
+      "sha256": "cd00e292c5970d3c5e2f0ffa5171e555bc46bfc4faddfb4a418b6840b86e79a3",
+      "bytes": 100
+    },
+    {
+      "file": "fixtures/solana/adversarial/empty-extension-table.json",
+      "kind": "synthetic",
+      "defect": "extended mint with no extensions at all",
+      "expectedVerdict": "NO_RETAINED_POWERS",
+      "sha256": "27b556a325c6e5c27268ee0b94c2183ac850f5cda157e10547f76cb216627aee",
+      "bytes": 166
+    },
+    {
+      "file": "fixtures/solana/adversarial/zero-length-extension.json",
+      "kind": "synthetic",
+      "defect": "zero-length nonTransferable entry is valid",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "6e8b0b38f260009825af32facf3b82cdc9f033c1102ec0fcd08e970ef1eeb558",
+      "bytes": 170
+    },
+    {
+      "file": "fixtures/solana/adversarial/delegate-and-nontransferable.json",
+      "kind": "synthetic",
+      "defect": "permanent delegate combined with non-transferable",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "516d907c1dc2490daf5dcf00482fe0142702dbd7bb4afa74e58cc27ab4d20954",
+      "bytes": 206
+    },
+    {
+      "file": "fixtures/solana/adversarial/hook-then-delegate.json",
+      "kind": "synthetic",
+      "defect": "dormant hook followed by permanent delegate",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "ad45afa12bc15d9aed16340be9f7e5cf36f0d3e730fa3f65e43a2994e609506a",
+      "bytes": 238
+    },
+    {
+      "file": "fixtures/solana/adversarial/terminator-record.json",
+      "kind": "synthetic",
+      "defect": "explicit 0/0 terminator record ends the table",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "88bdeea2c85093d146eddc2f83d6ad9b6298420620dd85f1c5c2d32a04dd9f2d",
+      "bytes": 206
+    },
+    {
+      "file": "fixtures/solana/adversarial/metadata-truncated-string.json",
+      "kind": "synthetic",
+      "defect": "tokenMetadata with a string length past the payload",
+      "expectedVerdict": "INCOMPLETE_READ",
+      "sha256": "f95f17bc3bbbd4c26fb10ac0a67cfc1838b42861125f4ac0171146311f000622",
+      "bytes": 242
+    },
+    {
+      "file": "fixtures/solana/adversarial/many-valid-extensions.json",
+      "kind": "synthetic",
+      "defect": "several valid extensions in sequence",
+      "expectedVerdict": "RETAINED_POWERS",
+      "sha256": "73b12d715265607c5f94c6e95d5c71bfde5ced023e97b9ae78a695f8c705d027",
+      "bytes": 306
+    },
+    {
+      "file": "fixtures/solana/adversarial/delegate-zero-key.json",
+      "kind": "synthetic",
+      "defect": "permanent delegate revoked (all-zero key) is not a power",
+      "expectedVerdict": "NO_RETAINED_POWERS",
+      "sha256": "f612e9529c24b9ee85b5c14eaf0f80871d0a94d97d1410950275600c5d87a0cb",
+      "bytes": 202
+    },
+    {
+      "file": "fixtures/solana/adversarial/hook-zero-authority.json",
+      "kind": "synthetic",
+      "defect": "hook with zero authority and zero program is inert",
+      "expectedVerdict": "NO_RETAINED_POWERS",
+      "sha256": "03ba4263b2a6fd5060076eaf21fd60df85bff2549d103c1aa6be5acb9ff2d553",
+      "bytes": 234
+    }
+  ]
+}

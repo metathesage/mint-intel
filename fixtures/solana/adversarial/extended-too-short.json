@@ -1,0 +1,9 @@
+{
+  "name": "extended-too-short",
+  "kind": "synthetic",
+  "defect": "extended account too short to hold a discriminator",
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "dataLen": 100,
+  "dataBase64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+  "expectedVerdict": "INCOMPLETE_READ"
+}

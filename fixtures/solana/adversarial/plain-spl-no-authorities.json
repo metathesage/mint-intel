@@ -1,0 +1,9 @@
+{
+  "name": "plain-spl-no-authorities",
+  "kind": "synthetic",
+  "defect": "82-byte mint with every authority revoked",
+  "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "dataLen": 82,
+  "dataBase64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+  "expectedVerdict": "NO_RETAINED_POWERS"
+}
